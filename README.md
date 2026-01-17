@@ -53,6 +53,6 @@ The system helps in early warning and better disaster preparedness.
 
 ## Author
 
-Gopika R Menon
+Muhammed Hadhi V S
 
 
